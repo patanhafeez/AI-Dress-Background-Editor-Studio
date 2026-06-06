@@ -1,0 +1,6 @@
+{
+  "name": "AI Dress & Background Editor",
+  "description": "Modern photo editing studio with AI dress templates, background remover, photo compressor, before-and-after comparisons, text overlay, and stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
